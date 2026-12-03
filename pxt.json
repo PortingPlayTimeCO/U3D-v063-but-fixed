@@ -1,9 +1,17 @@
 {
-    "name": "U3D IS WORKING NOW",
+    "name": "doom revamp with u3d",
     "version": "0.0.1",
     "dependencies": {
         "device": "*",
-        "U3D": "file:../u3d"
+        "U3D": "file:../u3d",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "browser-events": "*",
+        "color-coded-tilemap": "*",
+        "DOOM: heretic (by scmccoy) #2": "pub:94390-12396-11294-62745",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0",
+        "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
+        "pxt-raycasting": "github:aqeeaqee/pxt-raycasting#v0.3.18",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.6.0"
     },
     "files": [
         "main.blocks",
